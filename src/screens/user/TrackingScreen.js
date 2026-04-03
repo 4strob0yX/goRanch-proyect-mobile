@@ -36,13 +36,6 @@ export default function TrackingScreen({ route, navigation }) {
   }, []);
 
   useEffect(() => {
-    // Auto-cancel after 5 minutes if still buscando
-    if (servicio?.estatus === 'buscando') {
-      const elapsed = Date.now() - startTimeRef.current;
-      if (elapsed > 5 * 60 * 1000) {
-        handleCancel(true);
-      }
-    }
     // Stop polling on terminal states
     if (servicio?.estatus === 'completado' || servicio?.estatus === 'cancelado') {
       clearInterval(intervalRef.current);

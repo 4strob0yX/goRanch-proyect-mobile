@@ -1,8 +1,10 @@
 import * as SecureStore from 'expo-secure-store';
 
-// Your Laravel server IP — detected from your network
-const BASE_URL = 'http://192.168.0.188:8000/api'; // LAN IP for Expo Go on physical device
-// const BASE_URL = 'http://10.0.2.2:8000/api'; // Use this for Android emulator instead
+// ── Producción (PANDORAXDN) ──
+const BASE_URL = 'https://web-goranch.utvt.cloud/api';
+// ── Local dev ──
+// const BASE_URL = 'http://192.168.20.69:8000/api'; // LAN IP for Expo Go
+// const BASE_URL = 'http://10.0.2.2:8000/api'; // Android emulator
 
 const TOKEN_KEY = 'auth_token';
 
